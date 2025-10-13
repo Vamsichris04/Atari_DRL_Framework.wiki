@@ -20,6 +20,8 @@ Combine the the current separate portions of the project together. Additionally,
 | 3 | Create API to Call Backend | Makes connection between frontend and backend | 1 | [[#6](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/6)] |
 | 4 | Game Playing Screen | Will Allow User to Play a Game to Compare with the Agent | 3 | [[#8](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/8)] |
 | 5 | Game Selection Screen | Will Allow User to Choose a Game | 3 | [[#7](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/7)] |
+| 6 | Making an Evaluation framework | Will allow the user to load a trained model and evaluate the training metrics | 19 | [[#19](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/19)] |
+
 | 6 | [Insert Next PBI Title] | [Brief business value (~10 words)] | [#] | [Insert Link] |
 
 ---
