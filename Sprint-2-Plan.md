@@ -15,9 +15,12 @@ Combine the the current separate portions of the project together. Additionally,
 ## Product Backlog Items (PBIs)
 | Priority | PBI Title | Business Value | Story Points | GitLab Issue Link |
 |-----------|------------|----------------|---------------|--------------------|
-| 1 | Create Benchmarking Database | Provides a foundation for performance comparison and data-driven evaluation. | 5 | [[#15](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/15)]  |
-| 2 | Determine Data | Facilitates how the frontend and backend connect. | 5 | [[#5](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/5)] |
-| 3 | [Insert Next PBI Title] | [Brief business value (~10 words)] | [#] | [Insert Link] |
+| 1 | Determine Data | Facilitates how the frontend and backend connect. | 5 | [[#5](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/5)] |
+| 2 | Create Benchmarking Database | Provides a foundation for performance comparison and data-driven evaluation. | 5 | [[#15](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/15)]  |
+| 3 | Create API to Call Backend | Makes connection between frontend and backend | 1 | [[#6](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/6)] |
+| 4 | Game Playing Screen | Will Allow User to Play a Game to Compare with the Agent | 3 | [[#8](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/8)] |
+| 5 | Game Selection Screen | Will Allow User to Choose a Game | 3 | [[#7](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/7)] |
+| 6 | [Insert Next PBI Title] | [Brief business value (~10 words)] | [#] | [Insert Link] |
 
 ---
 
