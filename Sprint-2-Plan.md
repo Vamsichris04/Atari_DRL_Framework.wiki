@@ -15,8 +15,8 @@ Combine the the current separate portions of the project together. Additionally,
 ## Product Backlog Items (PBIs)
 | Priority | PBI Title | Business Value | Story Points | GitLab Issue Link |
 |-----------|------------|----------------|---------------|--------------------|
-| 1 | Create Benchmarking Database | Provides a foundation for performance comparison and data-driven evaluation. | 5 | [[#5](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/15)]  |
-| 2 | [Insert Next PBI Title] | [Brief business value (~10 words)] | [#] | [Insert Link] |
+| 1 | Create Benchmarking Database | Provides a foundation for performance comparison and data-driven evaluation. | 5 | [[#15](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/15)]  |
+| 2 | Determine Data | Facilitates how the frontend and backend connect. | 5 | [[#5](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/5)] |
 | 3 | [Insert Next PBI Title] | [Brief business value (~10 words)] | [#] | [Insert Link] |
 
 ---
