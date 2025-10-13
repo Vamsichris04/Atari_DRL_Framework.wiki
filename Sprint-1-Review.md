@@ -8,7 +8,7 @@ The goal of this sprint was to set up the project. We achieved this goal because
 |------|----------|-------------|------|-------|
 | Coltrane Bautch | ? | ? | ? | ? |
 | Gavin Danner-Rivers | 2.5 | 2.5 | 38.5 | **43.5** |
-| Sukhbir Singh | ? | ? | ? | ? |
+| Sukhbir Singh | 2.5 | 2.5 | 36 | **41** |
 | Vamsi Sudersanam | ? | ? | ? | ? |
 | Ethan White | ? | ? | ? | ? |
 
@@ -28,7 +28,14 @@ TODO
 * 2 hours on Frontend API Wrapper and Moving Temporary Backend
 
 ### Sukhbir Singh
-TODO
+* 8 hours on Researching Reinforcement Learning Algorithms (DDPG, PPO, A2C)
+* 5 hours on Studying DDPG Architecture and Actor-Critic Frameworks
+* 4.5 hours on Reviewing/Testing and Understanding DDPG Base Code
+* 5.5 hours on Setting Up Environment and Configuring Lunar Lander Training
+* 4 hours on Running and Monitoring DDPG Training Sessions
+* 4 hours on Debugging Model Performance and Adjusting Hyperparameters
+* 3 hours on Analyzing Training Logs and Reward Trends
+* 2 hours on Summarizing Results and Planning Next Steps
 
 ### Vamsi Sudersanam
 TODO
