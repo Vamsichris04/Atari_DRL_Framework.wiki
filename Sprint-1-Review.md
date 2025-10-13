@@ -9,7 +9,7 @@ The goal of this sprint was to set up the project. We achieved this goal because
 | Coltrane Bautch | ? | ? | ? | ? |
 | Gavin Danner-Rivers | 2.5 | 2.5 | 38.5 | **43.5** |
 | Sukhbir Singh | 2.5 | 2.5 | 36 | **41** |
-| Vamsi Sudersanam | ? | ? | ? | ? |
+| Vamsi Sudersanam | 2.5 | 3 | 30 | 35.5|
 | Ethan White | ? | ? | ? | ? |
 
 ## Time Per PBI
@@ -38,7 +38,14 @@ TODO
 * 2 hours on Summarizing Results and Planning Next Steps
 
 ### Vamsi Sudersanam
-TODO
+* 10 hours learning Reinforcement Learning, Deep RL, how to initially set up the codebase
+* 5 hours on Researching and Tuning DQN Hyperparameters (learning rate, epsilon decay, replay buffer, target update frequency)  
+* 3 hours on Experimenting with Breakout to Improve Model Performance and Maximize Score  
+* 4 hours on Planning Repository Structure for Managing Large Datasets, Logs, and Model Checkpoints  
+* 3 hours on Setting Up Environment and Dependencies for Local Development and ROSIE Compatibility  
+* 2 hours on Testing ROSIE Access, Job Submission Scripts, and GPU Configurations for Training Scalability  
+* 3 hours on Documenting Results and Maintaining Notes on Model Performance and Run Statistics  
+
 
 ### Ethan White
 TODO
