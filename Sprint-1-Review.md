@@ -10,7 +10,7 @@ The goal of this sprint was to set up the project. We achieved this goal because
 | Gavin Danner-Rivers | 2.5 | 2.5 | 38.5 | **43.5** |
 | Sukhbir Singh | 2.5 | 2.5 | 36 | **41** |
 | Vamsi Sudersanam | 2.5 | 3 | 30 | **38**|
-| Ethan White | ? | ? | ? | ? |
+| Ethan White | 2.5 | 4 | 23 | 30 |
 
 ## Time Per PBI
 ### Coltrane Bautch
@@ -49,7 +49,9 @@ TODO
 
 
 ### Ethan White
-TODO
-
+* 12 hours of research: Gymnasium docs, pygame docs, pygame_gui docs, DRL papers and videos
+* 5 hours on implementing playable Atari game environments with pygame/gymnasium
+* 3 hours on implementing basic GUI for selecting game to play using pygame_gui
+* 3 hours on running DQN training program and modifying hyper parameters
 ## Product Owner Feedback
 No product owner is currently assigned. Future sprints will include documented feedback from the Product Owner in the form of meeting notes or correspondence once the role has been filled.
