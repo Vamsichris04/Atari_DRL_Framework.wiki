@@ -6,15 +6,20 @@ The goal of this sprint was to set up the project. We achieved this goal because
 ## Work Summary
 | Name | Meetings (hours) | Assignments (hours) | PBIs (hours) | Total (hours) |
 |------|----------|-------------|------|-------|
-| Coltrane Bautch | ? | ? | ? | ? |
+| Coltrane Bautch | 2.5 | 3 | 29 | **34.5** |
 | Gavin Danner-Rivers | 2.5 | 2.5 | 38.5 | **43.5** |
 | Sukhbir Singh | 2.5 | 2.5 | 36 | **41** |
 | Vamsi Sudersanam | 2.5 | 3 | 30 | **38**|
-| Ethan White | 2.5 | 4 | 23 | 30 |
+| Ethan White | 2.5 | 4 | 23 | **30** |
 
 ## Time Per PBI
 ### Coltrane Bautch
-TODO
+- 5.5 Hours: Research on deep reinforcement algorithms
+- 4.5 Hours: Research and planning techstack and project structure
+- 4 Hours: Setting up REST API to connect frontend and backend
+- 4 Hours: Researching and planning integrating websocket with Open Gymnasium
+- 6 Hours: Implementing and debugging frontend websocket and REST API calls
+- 5 Hours: Making alterations to API setup to merge in with new frontend work
 
 ### Gavin Danner-Rivers
 * 3 hours on User Journey and User Stories
