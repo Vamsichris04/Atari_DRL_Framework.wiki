@@ -9,7 +9,7 @@ The goal of this sprint was to set up the project. We achieved this goal because
 | Coltrane Bautch | ? | ? | ? | ? |
 | Gavin Danner-Rivers | 2.5 | 2.5 | 38.5 | **43.5** |
 | Sukhbir Singh | 2.5 | 2.5 | 36 | **41** |
-| Vamsi Sudersanam | 2.5 | 3 | 30 | 35.5|
+| Vamsi Sudersanam | 2.5 | 3 | 30 | **35.5**|
 | Ethan White | ? | ? | ? | ? |
 
 ## Time Per PBI
