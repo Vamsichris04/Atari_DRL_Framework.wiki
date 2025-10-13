@@ -35,3 +35,6 @@ TODO
 
 ### Ethan White
 TODO
+
+## Product Owner Feedback
+No product owner is currently assigned. Future sprints will include documented feedback from the Product Owner in the form of meeting notes or correspondence once the role has been filled.
