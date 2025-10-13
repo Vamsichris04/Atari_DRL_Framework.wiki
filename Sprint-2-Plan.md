@@ -21,7 +21,11 @@ Combine the the current separate portions of the project together. Additionally,
 | 4 | Game Playing Screen | Will Allow User to Play a Game to Compare with the Agent | 3 | [[#8](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/8)] |
 | 5 | Game Selection Screen | Will Allow User to Choose a Game | 3 | [[#7](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/7)] |
 | 6 | Making an Evaluation framework | Will allow the user to load a trained model and evaluate the training metrics | ? | [[#19](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/19)] |
-| 7 | [Insert Next PBI Title] | [Brief business value (~10 words)] | [#] | [Insert Link] |
+| 7 | [Implement Policy-Based (PPO) Model Training] | [Adds new model architecture to 'toolbelt' of models] | [3] | [[#17](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/17)] |
+| 8 | [implement Rainbow Model Training] | [Adds new model architecture to 'toolbelt' of models] | [3] | [[#18](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/18)] |
+| 9 | [Adapt Model Training Program for Multiple Games] | [Will allow the user to engage with all available game environments] | [?] | [[#16](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/16)] |
+| 10 | [Insert Next PBI Title] | [Brief business value (~10 words)] | [#] | [Insert Link] |
+
 
 ---
 
