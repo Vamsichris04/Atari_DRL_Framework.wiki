@@ -2,7 +2,7 @@
 
 **Sprint Duration:** October 13th - 27th    
 **Product Owner:** Not assigned at this time  
-**Sprint Milestone:** [Insert GitLab Milestone Link]
+**Sprint Milestone:** https://github.com/Vamsichris04/Atari_DRL_Framework/milestone/1
 
 ---
 
