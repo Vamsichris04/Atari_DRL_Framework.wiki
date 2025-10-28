@@ -20,6 +20,7 @@ Continue from the previous sprint, and combine the the current separate portions
 | 3 | Backend: Hyperparameter training for DQN | Optimize model training for DQN | 5 | [[#21]
 (https://github.com/Vamsichris04/Atari_DRL_Framework/issues/21) ] |
 | 4 | Looking into project scope | Help steer development such that time is not wasted | 3 | [[#22](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/22) ] |
+
 ---
 
 ## Product Owner Input
