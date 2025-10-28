@@ -16,7 +16,7 @@ Continue from the previous sprint, and combine the the current separate portions
 | Priority | PBI Title | Business Value | Story Points | GitLab Issue Link |
 |-----------|------------|----------------|---------------|--------------------|
 | 1 | Frontend: Agent Configuration Screen | Will allow the user to configure the agent. | 5 | [[#9](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/9)] |
-| 2 | Backend Hyperparameter Tuning for Rainbow DQN | Creates effective Rainbow DQN model | 5 | [[#20] (https://github.com/Vamsichris04/Atari_DRL_Framework/issues/20)] |
+| 2 | Backend Hyperparameter Tuning for Rainbow DQN | Creates effective Rainbow DQN model | 5 | [[#20]https://github.com/Vamsichris04/Atari_DRL_Framework/issues/20)] |
 
 ---
 
