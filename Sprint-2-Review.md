@@ -8,7 +8,7 @@ The goals of this sprint were to combine the the current separate portions of th
 |------|----------|-------------|------|-------|
 | Coltrane Bautch | 3.0 | ? | ? | **?** |
 | Gavin Danner-Rivers | 3.0 | 5.0 | 12.0 | **20.0** |
-| Sukhbir Singh | 3.0 | ? | ? | **?** |
+| Sukhbir Singh | 3.0 | 5.0 | 14.0 | **22.0** |
 | Vamsi Sudersanam | 2.0 | ? | ? | **?**|
 | Ethan White | 3.0 | ? | ? | **?** |
 
@@ -24,7 +24,10 @@ TODO
   * Simultaneous, but roughly 4 hours on game selection screen, 4 hours on game playing screen, and 1.5 hours on adding other games
 
 ### Sukhbir Singh
-TODO
+* 5 hours finalizing and debugging the PPO (Proximal Policy Optimization) implementation, including hyperparameter tuning and stabilizing training performance
+* 3 hours testing PPO agents across multiple game environments to verify reward consistency and policy behavior
+* 2.5 hours integrating PPO outputs with the benchmarking database, ensuring training results were correctly stored and formatted for later analysis
+* 3.5 hours debugging reward normalization and model-environment compatibility issues during testing
 
 ### Vamsi Sudersanam
 TODO  
