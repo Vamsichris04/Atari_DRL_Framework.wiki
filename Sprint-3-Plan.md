@@ -19,7 +19,7 @@ Continue from the previous sprint, and combine the the current separate portions
 | 2 | Backend Hyperparameter Tuning for Rainbow DQN | Creates effective Rainbow DQN model | 5 | [[#20](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/20)] |
 | 3 | Backend: Hyperparameter training for DQN | Optimize model training for DQN | 5 | [[#21](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/21)] |
 | 4 | Backend: Hyperparameter training for PPO | Optimize model training for PPO | 5 | [[#23](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/23)] |
-| 5 | Looking into project scope | Help steer development such that time is not wasted | 3 | [ [#22] (https://github.com/Vamsichris04/Atari_DRL_Framework/issues/22)] |
+| 5 | Looking into project scope | Help steer development such that time is not wasted | 3 | [ [#22](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/22)] |
 
 ---
 
