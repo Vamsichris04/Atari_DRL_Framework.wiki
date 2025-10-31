@@ -6,7 +6,7 @@
 5. The user's configuration selection is formatted into a YAML file
 6. That YAML file is sent via API to the backend
 7. The backend runs using that YAML file (possibly creating a video of it playing the game that the user is later able to watch)
-- 1. OR we store results for every allowable configuration in a database and just return the matching pre-saved results, so the user doesn't have to wait for it to run
+    1. OR we store results for every allowable configuration in a database and just return the matching pre-saved results, so the user doesn't have to wait for it to run
 8. The backend sends back the results as a JSON file via API
 9. The frontend reads in the JSON file
 10. The user is shown the results as charts and statistics, with comparisons to the user's own results from playing the game themselves
