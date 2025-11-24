@@ -8,8 +8,8 @@ The goals of this sprint were to combine the the current separate portions of th
 |------|----------|-------------|------|-------|
 | Coltrane Bautch | ? | ? | ? | **?** |
 | Gavin Danner-Rivers | 2.0 | 2.0 | 26.0 | **30.0** |
-| Sukhbir Singh | ? | ? | ? | **?** |
-| Vamsi Sudersanam | ? | ? | ? | **?**|
+| Sukhbir Singh | 2.0 | 2.0 | 22.0 | **26.0** |
+| Vamsi Sudersanam | 2.0 | 3.0 | 22.0 | **27.0**|
 | Ethan White | ? | ? | ? | **?** |
 
 ## Time Per PBI
@@ -21,10 +21,16 @@ TODO
 * 1 hour on updating the user flow based on the current direction
 
 ### Sukhbir Singh
-TODO
+*7 hours finalizing PPO implementation across initial games
+*6 hours generating and formatting usable benchmarking data
+*5 hours implementing PPO for additional Atari games (9/57 completed)
+*4 hours debugging, verifying environment compatibility, and validating results
 
 ### Vamsi Sudersanam
-TODO  
+*8 hours implementing DQN framework for multiple Atari environments
+*8 hours refining training stability and adjusting hyperparameters for DQN
+*6 hours working in playback
+*5 hours debugging environment issues and preparing configurations for remaining games
 
 ### Ethan White
 TODO
