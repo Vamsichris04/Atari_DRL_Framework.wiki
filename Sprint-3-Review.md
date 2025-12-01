@@ -21,16 +21,16 @@ TODO
 * 1 hour on updating the user flow based on the current direction
 
 ### Sukhbir Singh
-*7 hours finalizing PPO implementation across initial games
-*6 hours generating and formatting usable benchmarking data
-*5 hours implementing PPO for additional Atari games (9/57 completed)
-*4 hours debugging, verifying environment compatibility, and validating results
+* 7 hours finalizing PPO implementation across initial games
+* 6 hours generating and formatting usable benchmarking data
+* 5 hours implementing PPO for additional Atari games (9/57 completed)
+* 4 hours debugging, verifying environment compatibility, and validating results
 
 ### Vamsi Sudersanam
-*8 hours implementing DQN framework for multiple Atari environments
-*8 hours refining training stability and adjusting hyperparameters for DQN
-*6 hours working in playback
-*5 hours debugging environment issues and preparing configurations for remaining games
+* 8 hours implementing DQN framework for multiple Atari environments
+* 8 hours refining training stability and adjusting hyperparameters for DQN
+* 6 hours working in playback
+* 5 hours debugging environment issues and preparing configurations for remaining games
 
 ### Ethan White
 TODO
