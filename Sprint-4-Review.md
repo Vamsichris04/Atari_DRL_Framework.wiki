@@ -1,0 +1,35 @@
+# Sprint 4 Review
+
+## Sprint Goal
+The goals of this sprint were to continue from the previous sprint, and combine the the current separate portions of the project together and add support for all Atari games. We did add support for all of the games, but the project is still a bit segmented. Therefore, we did not fully achieve these goals.
+
+## Work Summary
+| Name | Meetings (hours) | Assignments (hours) | PBIs (hours) | Total (hours) |
+|------|----------|-------------|------|-------|
+| Coltrane Bautch | ? | ? | ? | **?** |
+| Gavin Danner-Rivers | 4.0 | 4.5 | 16.5 | **25.0** |
+| Sukhbir Singh | ? | ? | ? | **?** |
+| Vamsi Sudersanam | ? | ? | ? | **?**|
+| Ethan White | ? | ? | ? | **?** |
+
+## Time Per PBI
+### Coltrane Bautch
+TODO
+
+### Gavin Danner-Rivers
+* 4 hours on refactoring the configuration page
+* 1.5 hours on creating an API wrapper to send configuration as YAML to the backend [(#25)](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/25)
+* 9.5 hours on adding the remaining 99 Atari games to the frontend [(#26)](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/26)
+* 1.5 hours on allowing searching of games [(#27)](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/27)
+
+### Sukhbir Singh
+TODO
+
+### Vamsi Sudersanam
+TODO
+
+### Ethan White
+TODO
+
+## Product Owner Feedback
+No product owner is currently assigned. If a product owner is acquired, future sprints will include documented feedback from the Product Owner in the form of meeting notes or correspondence once the role has been filled.
