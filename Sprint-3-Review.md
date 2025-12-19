@@ -10,7 +10,7 @@ The goals of this sprint were to combine the the current separate portions of th
 | Gavin Danner-Rivers | 2.0 | 2.0 | 26.0 | **30.0** |
 | Sukhbir Singh | 2.0 | 2.0 | 22.0 | **26.0** |
 | Vamsi Sudersanam | 2.0 | 3.0 | 22.0 | **27.0**|
-| Ethan White | ? | ? | ? | **?** |
+| Ethan White | 2.0 | 2.0 | 25 | **29** |
 
 ## Time Per PBI
 ### Coltrane Bautch
@@ -33,7 +33,10 @@ TODO
 * 5 hours debugging environment issues and preparing configurations for remaining games
 
 ### Ethan White
-TODO
+* 5 hours implementing hyper-parameter tuning program for RainbowDQN
+* 10 hours hyper-parameter tuning RainbowDQN model
+* 4 hours researching agent 57 
+* 6.5 hours implementing and minor testing of large multi-config RainbowDQN yaml file for all ALE Atari games 
 
 ## Product Owner Feedback
 No product owner is currently assigned. If a product owner is acquired, future sprints will include documented feedback from the Product Owner in the form of meeting notes or correspondence once the role has been filled.
