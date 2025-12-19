@@ -10,7 +10,7 @@ The goals of this sprint were to combine the the current separate portions of th
 | Gavin Danner-Rivers | 3.0 | 5.0 | 12.0 | **20.0** |
 | Sukhbir Singh | 3.0 | 5.0 | 14.0 | **22.0** |
 | Vamsi Sudersanam | 2.0 | ? | ? | **?**|
-| Ethan White | 3.0 | ? | ? | **?** |
+| Ethan White | 3.0 | 3.0 | 20 | **26** |
 
 ## Time Per PBI
 ### Coltrane Bautch
@@ -33,7 +33,9 @@ TODO
 TODO  
 
 ### Ethan White
-TODO
+* 6.5 hours researching Rainbow DQN
+* 8 hours implementing Rainbow DQN
+* 5.5 hours testing Rainbow DQN training script and beginning hyperparameter tuning
 
 ## Product Owner Feedback
 No product owner is currently assigned. Future sprints will include documented feedback from the Product Owner in the form of meeting notes or correspondence once the role has been filled.
