@@ -10,7 +10,7 @@ The goals of this sprint were to continue from the previous sprint, and combine 
 | Gavin Danner-Rivers | 4.0 | 4.5 | 16.5 | **25.0** |
 | Sukhbir Singh | ? | ? | ? | **?** |
 | Vamsi Sudersanam | ? | ? | ? | **?**|
-| Ethan White | ? | ? | ? | **?** |
+| Ethan White | 4.0 | 8 | 16 | **28** |
 
 ## Time Per PBI
 ### Coltrane Bautch
@@ -29,7 +29,7 @@ TODO
 TODO
 
 ### Ethan White
-TODO
+* 16 hours running each ALE Atari game environment from multi-config file, ensuring each environment is usable
 
 ## Product Owner Feedback
 No product owner is currently assigned. If a product owner is acquired, future sprints will include documented feedback from the Product Owner in the form of meeting notes or correspondence once the role has been filled.
