@@ -1,20 +1,21 @@
 # Sprint 5 Plan
 
-**Sprint Duration:** January __ - February __       
+**Sprint Duration:** January 19, 2026 - February 9, 2026       
 **Product Owner:** Not assigned at this time  
-**Sprint Milestone:** [[GitHub Milestone](https://github.com/Vamsichris04/Atari_DRL_Framework/milestone/3)]
+**Sprint Milestone:** [[GitHub Milestone](https://github.com/Vamsichris04/Atari_DRL_Framework/milestone/5)]
 
 ---
 
 ## Sprint Goal
 
-Continue from the previous sprint, and combine the the current separate portions of the project together and add support for all Atari games.
+Merge all existing code together, so that we know what is done and what to do next.
 
 ---
 
 ## Product Backlog Items (PBIs)
-| Priority | PBI Title | Business Value | Story Points | GitLab Issue Link |
-|-----------|------------|----------------|---------------|--------------------|
+| Priority | PBI Title | Business Value | Story Points | GitLab Issue Link | Assigned To: |
+|----------|-----------|----------------|--------------|-------------------|-------------|
+| 1 | Merge All Existing Code Together | Will allow us to better plan for future sprints. | 5 | [[#33](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/33)] | The whole team |
 
 ---
 
