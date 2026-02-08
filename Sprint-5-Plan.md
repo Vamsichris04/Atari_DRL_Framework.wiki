@@ -13,7 +13,7 @@ Merge all existing code together, so that we know what is done and what to do ne
 ---
 
 ## Product Backlog Items (PBIs)
-| Priority | PBI Title | Business Value | Story Points | GitLab Issue Link | Assigned To: |
+| Priority | PBI Title | Business Value | Story Points | GitHub Issue Link | Assigned To: |
 |----------|-----------|----------------|--------------|-------------------|-------------|
 | 1 | Merge All Existing Code Together | Will allow us to better plan for future sprints. | 5 | [[#33](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/33)] | The whole team |
 
