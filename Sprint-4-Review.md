@@ -8,7 +8,7 @@ The goals of this sprint were to continue from the previous sprint, and combine 
 |------|----------|-------------|------|-------|
 | Coltrane Bautch | ? | ? | ? | **?** |
 | Gavin Danner-Rivers | 4.0 | 4.5 | 16.5 | **25.0** |
-| Sukhbir Singh | ? | ? | ? | **?** |
+| Sukhbir Singh | 4.0 | 6.0 | 14 | **24** |
 | Vamsi Sudersanam | ? | ? | ? | **?**|
 | Ethan White | 4.0 | 8 | 16 | **28** |
 
@@ -23,7 +23,8 @@ TODO
 * 1.5 hours on allowing searching of games [(#27)](https://github.com/Vamsichris04/Atari_DRL_Framework/issues/27)
 
 ### Sukhbir Singh
-TODO
+* 8 hours implementing algo functionality to each remaining game
+* 6 hours testing and correcting config files
 
 ### Vamsi Sudersanam
 TODO
